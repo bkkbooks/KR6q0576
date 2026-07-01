@@ -1,0 +1,146 @@
+canonical_identifier: bkk:krp/KR6q0576/J/v1
+canonical_location: https://kanripo.org/bkk/KR6q0576/J/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 溈山古梅冽禪師語錄
+  identifiers:
+    krp: KR6q0576
+    cbeta: J39nB463
+    cbeta_old_id: J39nB463
+    authorityid: CA0006068
+    json_key: JB463
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/J/J39/J39nB463.xml
+    old_id: J39nB463
+  edition:
+    short: J
+assets:
+  parts:
+  - {seq: 0, filename: KR6q0576_000-J.yaml, hash: 'sha256:cfdc8890e590379be608ed02755f2d56fb95134e00855d217df2fed1f3baf103'}
+  - {seq: 2, filename: KR6q0576_002-J.yaml, hash: 'sha256:76cb97b9d62985a825c0cf30933393452aef6f53c02ede878e1c793414a760ab'}
+  - {seq: 3, filename: KR6q0576_003-J.yaml, hash: 'sha256:3f06f876ba236b44d2147edd57241d221a0d263e8b7ed6334ffcd0c3c061a3a4'}
+  - {seq: 4, filename: KR6q0576_004-J.yaml, hash: 'sha256:386e317c1029aa7751a57afb58730d41162d5d5d5acc7c2657d00efc9a8bd6a9'}
+  - {seq: 5, filename: KR6q0576_005-J.yaml, hash: 'sha256:61085702aee9c7dbbcbb6f8c77bd0767dd10c4beea3e805f172dd5703acf4a57'}
+  - {seq: 6, filename: KR6q0576_006-J.yaml, hash: 'sha256:f0380b747f3bcd0ce0d2528692fcedb9c0068086376fb1846905caece549d0fa'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6q0576_000-J.markers.yaml, hash: 'sha256:e9d6e596f63d36e5bb8fd835e7b1c5278801df7fac6decc361b95d840b656ffe'}
+  - {seq: 2, role: markers, filename: assets/KR6q0576_002-J.markers.yaml, hash: 'sha256:421ed781c8f402fac90a032646e59c7a877df7f69bc5ac6319d5c0ba69e4a62f'}
+  - {seq: 3, role: markers, filename: assets/KR6q0576_003-J.markers.yaml, hash: 'sha256:3e9e036082a5ad50dae7ee14da0cfccc4e7fd83babfbed19334fbc8c9d259b48'}
+  - {seq: 4, role: markers, filename: assets/KR6q0576_004-J.markers.yaml, hash: 'sha256:07e8ee01d1694b75ce9a22a77e30274cbbae67dc5c46ea354887fb3e31b44f9f'}
+  - {seq: 5, role: markers, filename: assets/KR6q0576_005-J.markers.yaml, hash: 'sha256:297fc3f96e4711ed7d1e7f8db600e51e72577485e9793ec41aa70377b3abbf20'}
+  - {seq: 6, role: markers, filename: assets/KR6q0576_006-J.markers.yaml, hash: 'sha256:1a2e6b708434c35a63ed0c922a384055e5cc981ac0370221f97b0baa6251f28c'}
+table_of_contents:
+- ref:
+    seq: 2
+    marker_id: KR6q0576_J_1a-juan-start
+    span:
+    - body
+    - 0
+    - 8093
+  label: 古梅洌禪師語錄卷上
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0576_J_1a-mulu-1
+    span:
+    - body
+    - 6
+    - 6
+  label: 住潭州人溈山密印禪寺語錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0576_J_1b-juan-start
+    span:
+    - body
+    - 0
+    - 6989
+  label: 古梅洌禪師語錄卷上二
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0576_J_1b-mulu-1
+    span:
+    - body
+    - 6
+    - 6
+  label: 住潭州芙蓉山廣化禪寺語錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0576_J_1c-juan-start
+    span:
+    - body
+    - 0
+    - 8028
+  label: 古梅洌禪師語錄卷上三
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0576_J_1c-mulu-1
+    span:
+    - body
+    - 6
+    - 6
+  label: 舉古
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0576_J_1c-mulu-2
+    span:
+    - body
+    - 8028
+    - 8028
+  label: 卷下(一)
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6q0576_J_2a-juan-start
+    span:
+    - body
+    - 0
+    - 7513
+  label: 古梅洌禪師語錄卷下
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6q0576_J_2a-mulu-1
+    span:
+    - body
+    - 6
+    - 6
+  label: 住潭州大溈山密印禪寺首座寮秉拂語錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6q0576_J_2b-juan-start
+    span:
+    - body
+    - 0
+    - 7682
+  label: 古梅洌禪師語錄卷下二
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6q0576_J_2b-mulu-1
+    span:
+    - body
+    - 6
+    - 6
+  label: 住潭州芙蓉山廣化禪寺首座寮秉拂語錄
+  type: mulu
+  level: 1
+hash: sha256:3a5e813b8ac99da31577be7ef480951b30d2ae3754b38496e57239399d2608e4
